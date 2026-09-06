@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/harpertoken/welcome-issues/main/.github/assets/thumbnail.png" alt="welcome-issues" width="100%">
+  <img src="https://raw.githubusercontent.com/Coccinella-Labs/welcome-issues/main/.github/assets/thumbnail.png" alt="welcome-issues" width="100%">
 </p>
 
 # welcome-issues
